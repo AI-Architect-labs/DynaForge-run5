@@ -1,5 +1,5 @@
 Harness: Claude Code
-Model: claude-sonnet-5-5
+Model: claude-opus-5-5
 
 # Planner Seat Mandate
 

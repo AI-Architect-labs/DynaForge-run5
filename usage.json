@@ -1,0 +1,15 @@
+{
+  "workspace": "C:\\Users\\BIJILI MADHU\\OneDrive\\Desktop\\I am iron man\\AI-digital-products\\DynaForge\\factory-workspace",
+  "sessions": 6,
+  "models": {
+    "claude-opus-5-5": {
+      "input": 894,
+      "cache_write": 1148652,
+      "cache_read": 53944929,
+      "output": 454998,
+      "first": "2026-12-16T12:04:12.527Z",
+      "last": "2026-12-17T04:56:37.023Z",
+      "sessions": 6
+    }
+  }
+}
